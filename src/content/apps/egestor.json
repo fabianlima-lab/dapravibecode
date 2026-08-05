@@ -1,0 +1,15 @@
+{
+  "name": "Egestor",
+  "slug": "egestor",
+  "category": "ERP",
+  "priceBRL": 139,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe"],
+  "note": "Mais um ERP fiscal. O padrão já deu pra notar, né?",
+  "longTake": "Quarto ERP da lista, mesmo veredito, e isso é a tese funcionando: no Brasil, todo ERP que emite nota carrega o mesmo moat — homologação na SEFAZ, certificado digital, contingência fiscal. O estoque e o financeiro você clona; a nota fiscal, não. O padrão se repete porque a SEFAZ não aceita pull request.",
+  "seedVotes": 3,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.egestor.com.br/planos/"]
+}

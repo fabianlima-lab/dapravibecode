@@ -1,0 +1,15 @@
+{
+  "name": "Nibo",
+  "slug": "nibo",
+  "category": "Contábil",
+  "priceBRL": 120,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe"],
+  "note": "Feito pra contador. NFS-e municipal é um boss fight por cidade.",
+  "longTake": "O Nibo é ferramenta de contador, e o inimigo dele é a NFS-e: cada prefeitura tem seu próprio padrão, seu próprio webservice e suas próprias manhas. Manter emissão homologada em milhares de municípios é um trabalho de Sísifo que não cabe em prompt nenhum. O dashboard financeiro é o de menos.",
+  "seedVotes": 6,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.nibo.com.br/planos/"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "JivoChat",
+  "slug": "jivochat",
+  "category": "Atendimento",
+  "priceBRL": 59,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Chat no site sem WhatsApp oficial? Dá pra fazer.",
+  "longTake": "Um widget de chat no site com painel pro atendente é um projeto de websocket clássico — a IA escreve os dois lados. O QUASE fica por conta dos canais agregados: quando o JivoChat conecta WhatsApp, Instagram e telefone num inbox só, ele encosta em contratos e APIs oficiais que o seu clone não tem. Só chat no site? Vai fundo.",
+  "seedVotes": 9,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.jivochat.com.br/pricing/"]
+}

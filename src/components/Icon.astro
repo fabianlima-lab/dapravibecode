@@ -1,0 +1,27 @@
+---
+// Mapa fechado de ícones Lucide usados no site (SVG estático em build, sem CDN).
+import {
+  Stamp, QrCode, MessageCircle, Landmark, Network,
+  TrendingUp, Receipt, Wallet, ShoppingCart, Link as LinkIcon, Users,
+  ShoppingBag, Brain, Calendar, ClipboardList, Sparkles, Palette,
+  Workflow, FolderKanban, Bot, Mail, Calculator, Ticket, Package,
+  Check, Handshake, Banknote, GitFork, Vote, Box
+} from '@lucide/astro';
+
+const ICONS: Record<string, any> = {
+  stamp: Stamp, 'qr-code': QrCode, 'message-circle': MessageCircle,
+  landmark: Landmark, network: Network, 'trending-up': TrendingUp,
+  receipt: Receipt, wallet: Wallet, 'shopping-cart': ShoppingCart,
+  link: LinkIcon, users: Users, 'shopping-bag': ShoppingBag, brain: Brain,
+  calendar: Calendar, 'clipboard-list': ClipboardList, sparkles: Sparkles,
+  palette: Palette, workflow: Workflow, 'folder-kanban': FolderKanban,
+  bot: Bot, mail: Mail, calculator: Calculator, ticket: Ticket,
+  package: Package, check: Check, handshake: Handshake, banknote: Banknote,
+  'git-fork': GitFork, vote: Vote, box: Box
+};
+
+interface Props { name: string; class?: string }
+const { name, class: cls = 'icon' } = Astro.props;
+const Cmp = ICONS[name] ?? Box;
+---
+<Cmp class={cls} />

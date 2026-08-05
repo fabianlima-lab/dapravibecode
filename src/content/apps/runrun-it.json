@@ -1,0 +1,15 @@
+{
+  "name": "Runrun.it",
+  "slug": "runrun-it",
+  "category": "Projetos",
+  "priceBRL": 75,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Gestão de tarefas pro seu time: um app custom cobre 80%.",
+  "longTake": "Tarefas, quadros e timesheet são o exemplo de manual do que a IA constrói bem: dados simples, telas simples, regras suas. Um app custom pro seu time cobre 80% do uso e dispensa a mensalidade por usuário. Os 20% restantes — relatórios gerenciais prontos, apps mobile, permissões finas — são o que você decide se valem o boleto.",
+  "seedVotes": 7,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://runrun.it/pt-BR/planos"]
+}

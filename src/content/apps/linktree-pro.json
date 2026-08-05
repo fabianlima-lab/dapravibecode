@@ -1,0 +1,15 @@
+{
+  "name": "Linktree Pro",
+  "slug": "linktree-pro",
+  "category": "Link in bio",
+  "priceBRL": 50,
+  "priceModel": "monthly",
+  "verdict": "sim",
+  "moats": [],
+  "note": "Uma página HTML. Literalmente um prompt.",
+  "longTake": "É uma página com botões. Um prompt gera o HTML, outro publica de graça em qualquer host estático, e o seu link in bio fica até mais bonito que o plano Pro. Não existe moat aqui — existe inércia de quem nunca parou pra pensar que está pagando R$ 50/mês por uma lista de links.",
+  "seedVotes": 26,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://linktr.ee/s/pricing/"]
+}

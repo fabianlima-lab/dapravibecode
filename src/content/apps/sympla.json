@@ -1,0 +1,15 @@
+{
+  "name": "Sympla",
+  "slug": "sympla",
+  "category": "Eventos",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "nao",
+  "moats": ["pix", "rede"],
+  "note": "Página de evento dá. Bilheteria + repasse é papel de fintech.",
+  "longTake": "A página do evento com formulário de inscrição, qualquer vibecoder entrega hoje. A Sympla cobra taxa porque faz a parte de fintech: vender ingresso, processar Pix e cartão, segurar o dinheiro e repassar depois do evento — atividade regulada pelo Banco Central. Some a audiência do marketplace de eventos e o moat fecha a conta.",
+  "seedVotes": 4,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.sympla.com.br/taxas"]
+}

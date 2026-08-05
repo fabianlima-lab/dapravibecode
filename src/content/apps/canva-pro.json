@@ -1,0 +1,15 @@
+{
+  "name": "Canva Pro",
+  "slug": "canva-pro",
+  "category": "Design",
+  "priceBRL": 70,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": ["rede"],
+  "note": "Editor dá. A biblioteca de templates e assets, não.",
+  "longTake": "Um editor de imagem no browser com camadas e texto? Projetos assim existem open source, e a IA te ajuda a montar o seu. O que você não monta é o acervo: milhões de templates, fotos e elementos licenciados, mais o efeito de rede de quem compartilha designs. Pra posts simples com IA generativa, dá pra viver sem; pra quem depende do acervo, o moat é real.",
+  "seedVotes": 12,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.canva.com/pt_br/precos/"]
+}

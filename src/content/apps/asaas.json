@@ -1,0 +1,15 @@
+{
+  "name": "Asaas",
+  "slug": "asaas",
+  "category": "Cobranças",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "nao",
+  "moats": ["pix", "openfinance"],
+  "note": "Instituição de pagamento autorizada pelo BC. Próximo.",
+  "longTake": "O Asaas é uma instituição de pagamento autorizada pelo Banco Central: emite boleto, processa Pix, faz split e antecipação. Não existe versão vibecodada disso — a barreira é a licença, o capital regulatório e a operação de compliance, não a API. O painel de cobranças você clona; o direito de movimentar o dinheiro, não.",
+  "seedVotes": 10,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.asaas.com/precos"]
+}

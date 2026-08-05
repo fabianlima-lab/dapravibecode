@@ -1,0 +1,15 @@
+{
+  "name": "Notion",
+  "slug": "notion",
+  "category": "Notas",
+  "priceBRL": 67,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Seu segundo cérebro dá pra clonar. A sincronização em tempo real, menos.",
+  "longTake": "Pra uso solo, um vibecoder monta um clone de notas com blocos e banco de dados que cobre 80% do que você usa no Notion. O que separa o brinquedo do produto é engenharia dura: sync em tempo real multi-dispositivo, colaboração simultânea e dez anos de edge cases de editor. Não é moat regulatório — é só difícil de verdade.",
+  "seedVotes": 19,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.notion.com/pt/pricing"]
+}

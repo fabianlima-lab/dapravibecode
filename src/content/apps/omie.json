@@ -1,0 +1,15 @@
+{
+  "name": "Omie",
+  "slug": "omie",
+  "category": "ERP",
+  "priceBRL": 249,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe", "openfinance"],
+  "note": "ERP fiscal completo. O moat tem CNPJ e certificado digital.",
+  "longTake": "Cadastro, estoque e financeiro são telas — telas se vibecodam. Mas o Omie é um ERP fiscal: NF-e, NFS-e, SPED, conciliação bancária via Open Finance e uma rede de contadores parceiros. Cada peça dessas exige homologação, licença ou anos de relacionamento. O software é a parte fácil do produto.",
+  "seedVotes": 16,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.omie.com.br/planos/"]
+}

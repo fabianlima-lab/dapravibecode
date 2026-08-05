@@ -1,0 +1,15 @@
+{
+  "name": "Rock Content",
+  "slug": "rock-content",
+  "category": "Marketing",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Conteúdo com IA você já faz. A rede de freelas é outra história.",
+  "longTake": "A parte de produzir conteúdo a IA já engoliu — rascunho, pauta, SEO on-page, tudo no prompt. O que sobra na Rock Content é a operação humana: rede de freelancers vetados, revisão editorial e gestão de demanda. Se você aceita conteúdo de IA com revisão própria, dá pra substituir; se precisa de gente de verdade em escala, a rede ainda vale algo.",
+  "seedVotes": 2,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://rockcontent.com/br/precos/"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tiny ERP",
+  "slug": "tiny-erp",
+  "category": "ERP",
+  "priceBRL": 99,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe"],
+  "note": "NF-e + integração com marketplaces. Dois moats pelo preço de um.",
+  "longTake": "O Tiny vive na interseção de dois ativos que não se promptam: emissão de NF-e homologada e integrações mantidas com todos os grandes marketplaces. O painel de pedidos é a parte visível — e a parte trivial. Quem vende em marketplace com nota fiscal não tem versão caseira disso.",
+  "seedVotes": 9,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.tiny.com.br/planos"]
+}

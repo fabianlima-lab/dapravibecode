@@ -1,0 +1,15 @@
+{
+  "name": "Zapier",
+  "slug": "zapier",
+  "category": "Automação",
+  "priceBRL": 168,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Suas 5 automações dão em scripts. As 8.000 integrações, não.",
+  "longTake": "As cinco automações que você realmente usa viram cinco scripts agendados — a IA escreve cada um em minutos, e de graça. O que não dá pra replicar é o catálogo: milhares de integrações mantidas, com OAuth renovado e API quebrada consertada por alguém que não é você. Se suas automações são estáveis, vibecode; se você troca de ferramenta toda semana, pague o pedágio.",
+  "seedVotes": 8,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://zapier.com/pricing"]
+}

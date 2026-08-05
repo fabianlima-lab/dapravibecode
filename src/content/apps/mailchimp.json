@@ -1,0 +1,15 @@
+{
+  "name": "Mailchimp",
+  "slug": "mailchimp",
+  "category": "Email",
+  "priceBRL": 112,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": ["rede"],
+  "note": "O editor dá. A reputação de IP pra cair na inbox, não.",
+  "longTake": "Editor de email, lista de contatos e agendamento de campanha: tudo vibecodável em cima de um serviço de envio barato. O moat do Mailchimp é invisível: décadas de reputação de IP e relacionamento com Gmail e Outlook pra que seu email caia na inbox e não no spam. Lista pequena e engajada? Dá. Volume grande e frio? A entregabilidade te cobra.",
+  "seedVotes": 7,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://mailchimp.com/pricing/marketing/"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Zenvia",
+  "slug": "zenvia",
+  "category": "Atendimento",
+  "priceBRL": 400,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["whatsapp"],
+  "note": "SMS + WhatsApp oficial. Infra de telecom não se prompta.",
+  "longTake": "A plataforma de campanhas e atendimento é software comum. O que sustenta a Zenvia são os canais: contratos de BSP com a Meta pro WhatsApp oficial e acordos com operadoras pra SMS em escala. Infra de telecom e relacionamento contratual são exatamente o tipo de coisa que não sai de um prompt.",
+  "seedVotes": 12,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.zenvia.com/precos/"]
+}

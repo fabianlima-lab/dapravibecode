@@ -1,0 +1,15 @@
+{
+  "name": "Granatum",
+  "slug": "granatum",
+  "category": "Financeiro",
+  "priceBRL": 98,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": ["openfinance"],
+  "note": "Fluxo de caixa manual dá. Conexão bancária automática, não.",
+  "longTake": "Um fluxo de caixa com lançamentos manuais e gráficos é um app de fim de semana — categoria, valor, data, pronto. A linha que você não cruza sozinho é a conexão bancária automática: importar extrato em tempo real passa pelo Open Finance, que exige participante licenciado. Digita na mão? DÁ. Quer sincronizar? Paga.",
+  "seedVotes": 5,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.granatum.com.br/planos/"]
+}

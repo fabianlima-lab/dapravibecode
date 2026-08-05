@@ -1,0 +1,15 @@
+{
+  "name": "RD Station Marketing",
+  "slug": "rd-station-marketing",
+  "category": "Marketing",
+  "priceBRL": 599,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": ["rede"],
+  "note": "Landing page e automação dá. Entregabilidade de email em escala, não.",
+  "longTake": "Landing pages, formulários e fluxos de automação são CRUD com carinho — um vibecoder monta numa semana. O que não dá pra promptar é a entregabilidade: reputação de IP, warm-up de domínio e relacionamento com provedores de email levam anos pra construir. Se seu volume é pequeno, uma stack própria com um serviço de envio resolve; em escala, o moat aparece.",
+  "seedVotes": 41,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.rdstation.com/marketing/planos/"]
+}

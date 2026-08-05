@@ -1,0 +1,15 @@
+{
+  "name": "Calendly",
+  "slug": "calendly",
+  "category": "Agendamento",
+  "priceBRL": 67,
+  "priceModel": "monthly",
+  "verdict": "sim",
+  "moats": [],
+  "note": "Página + Google Calendar API. Tarde de sábado.",
+  "longTake": "Uma página que lê sua disponibilidade na API do Google Calendar e cria o evento quando alguém escolhe um horário. É o caso de uso perfeito pra vibecodar: uma API, um formulário, zero regulação. Se você só precisa de um link de agendamento pessoal, a assinatura é opcional desde 2023.",
+  "seedVotes": 18,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://calendly.com/pricing"]
+}

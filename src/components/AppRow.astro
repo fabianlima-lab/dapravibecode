@@ -1,0 +1,36 @@
+---
+import Icon from './Icon.astro';
+import { CAT_ICONS } from '../data/categories';
+import { MOATS, type MoatKey } from '../data/moats';
+
+interface Props { app: any; rank: number }
+const { app, rank } = Astro.props;
+const fmt = (n: number) => n.toLocaleString('pt-BR');
+const badgeLabel = { sim: 'DÁ', quase: 'QUASE', nao: 'NÃO DÁ' } as const;
+---
+<a
+  class="row"
+  href={`/app/${app.slug}`}
+  title={app.note}
+  data-verdict={app.verdict}
+  data-search={`${app.name} ${app.category}`.toLowerCase()}
+>
+  <div class="rank">{String(rank).padStart(2, '0')}</div>
+  <div class="app">
+    <div class="name">{app.name}</div>
+    <div class="tags">
+      <span class="tag"><Icon name={CAT_ICONS[app.category] || 'box'} />{app.category}</span>
+      {app.moats.map((m: MoatKey) => (
+        <span class="tag moat"><Icon name={MOATS[m].icon} />{MOATS[m].label}</span>
+      ))}
+      <span class="tag free">{app.note}</span>
+    </div>
+  </div>
+  <div class="price">
+    {app.priceModel === 'monthly' && app.priceBRL > 0
+      ? <Fragment><b>R$ {fmt(app.priceBRL)}</b>/mês</Fragment>
+      : <Fragment><b>% taxa</b>por venda</Fragment>}
+  </div>
+  <div class={`badge ${app.verdict}`}>{badgeLabel[app.verdict as keyof typeof badgeLabel]}</div>
+  <div class="votes"><b>{app.seedVotes}</b> <Icon name="vote" /></div>
+</a>

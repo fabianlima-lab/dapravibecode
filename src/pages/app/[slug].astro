@@ -1,0 +1,130 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import AppRow from '../../components/AppRow.astro';
+import Icon from '../../components/Icon.astro';
+import { MOATS, type MoatKey } from '../../data/moats';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('apps');
+  return entries.map((e) => ({ params: { slug: e.data.slug }, props: { app: e.data } }));
+}
+
+const { app } = Astro.props;
+const entries = await getCollection('apps');
+const related = entries
+  .map((e) => e.data)
+  .filter((a) => a.category === app.category && a.slug !== app.slug)
+  .sort((a, b) => b.seedVotes - a.seedVotes)
+  .slice(0, 5);
+
+const verdictLabel = { sim: 'DÁ', quase: 'QUASE', nao: 'NÃO DÁ' } as const;
+const v = verdictLabel[app.verdict as keyof typeof verdictLabel];
+const fmt = (n: number) => n.toLocaleString('pt-BR');
+const priceTxt = app.priceModel === 'monthly' && app.priceBRL > 0 ? `R$ ${fmt(app.priceBRL)}/mês` : 'taxa por venda';
+const title = `Dá pra vibecode o ${app.name}? Veredito: ${v}`;
+const description = `${app.note} Preço: ${priceTxt}.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: title,
+      acceptedAnswer: { '@type': 'Answer', text: app.longTake }
+    }
+  ]
+};
+---
+<Base title={title} description={description} ogImage={`/og/${app.slug}.png`} jsonLd={jsonLd}>
+  <div class="wrap">
+    <Nav />
+
+    <header class="apphero">
+      <a class="crumb" href="/#lista">← voltar pra lista da morte</a>
+      <h1>Dá pra vibecode o <span class="vname">{app.name}</span>?</h1>
+      <div class="verdict-hero">
+        <div class={`verdict-big ${app.verdict}`}>{v}</div>
+        <div class="pricebox">
+          plano de entrada
+          <b>{app.priceModel === 'monthly' && app.priceBRL > 0 ? `R$ ${fmt(app.priceBRL)}/mês` : '% por venda'}</b>
+          preço verificado em {app.priceCheckedAt}
+        </div>
+      </div>
+    </header>
+
+    <p class="take">{app.longTake}</p>
+
+    <section class="moatlist">
+      <h3>O que segura esse veredito</h3>
+      {app.moats.length > 0 ? (
+        app.moats.map((m: MoatKey) => (
+          <div class="moatcard">
+            <Icon name={MOATS[m].icon} />
+            <div>
+              <b>{MOATS[m].label}</b>
+              <p>{MOATS[m].desc}</p>
+            </div>
+          </div>
+        ))
+      ) : (
+        <p class="nomoat">Nenhum moat brasileiro identificado. Quando não tem SEFAZ, Banco Central nem Meta no caminho, a pergunta é só: você tem uma tarde livre?</p>
+      )}
+    </section>
+
+    <div class="votebox">
+      <div>
+        <div class="count" id="voteCount" data-seed={app.seedVotes}>{app.seedVotes}</div>
+        <div class="lbl">pessoas concordam com o veredito</div>
+      </div>
+      <button class="votebtn" id="voteBtn" data-slug={app.slug}>concordo, dá pra vibecodar assim</button>
+    </div>
+
+    {related.length > 0 && (
+      <section class="related">
+        <h3>Mais {app.category} no ranking</h3>
+        <div class="list">
+          {related.map((r, i) => <AppRow app={r} rank={i + 1} />)}
+        </div>
+      </section>
+    )}
+
+    <Footer />
+  </div>
+
+  <script>
+    // único JS da página: o voto
+    const btn = document.getElementById('voteBtn') as HTMLButtonElement;
+    const count = document.getElementById('voteCount')!;
+    const seed = Number(count.dataset.seed);
+    const slug = btn.dataset.slug!;
+    fetch(`/api/vote?slug=${slug}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (d) count.textContent = String(seed + d.count); })
+      .catch(() => {});
+    btn.addEventListener('click', async () => {
+      btn.disabled = true;
+      try {
+        const r = await fetch('/api/vote', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ slug, direction: 'up' })
+        });
+        if (r.ok) {
+          const d = await r.json();
+          count.textContent = String(seed + d.count);
+          btn.textContent = 'valeu — veredito reforçado';
+        } else if (r.status === 429) {
+          btn.textContent = 'você já votou hoje';
+        } else {
+          btn.disabled = false;
+        }
+      } catch {
+        btn.disabled = false;
+      }
+    });
+  </script>
+</Base>

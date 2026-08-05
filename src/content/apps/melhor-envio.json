@@ -1,0 +1,15 @@
+{
+  "name": "Melhor Envio",
+  "slug": "melhor-envio",
+  "category": "Logística",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "nao",
+  "moats": ["rede"],
+  "note": "O moat é o contrato com as transportadoras, não o site.",
+  "longTake": "Comparar fretes e imprimir etiquetas é uma tela — a tela mais fácil da lista, talvez. O que o Melhor Envio tem e você não tem são os contratos: tabelas negociadas com Correios e transportadoras que só existem com volume agregado de milhares de lojas. Você pode vibecodar o comparador; sem os contratos, ele compara preços que você não consegue pagar.",
+  "seedVotes": 3,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.melhorenvio.com.br/precos"]
+}

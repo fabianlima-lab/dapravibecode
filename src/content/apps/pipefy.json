@@ -1,0 +1,15 @@
+{
+  "name": "Pipefy",
+  "slug": "pipefy",
+  "category": "Processos",
+  "priceBRL": 150,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "Pra UM processo seu, um app custom é até melhor.",
+  "longTake": "O Pipefy é um construtor genérico de processos — e a graça do vibecode é que você não precisa do genérico. Pro SEU processo de aprovação ou onboarding, um app feito sob medida fica mais simples e mais rápido que configurar kanban de terceiro. O QUASE existe porque, pra uma empresa com dezenas de processos e times não técnicos, manter dezenas de apps custom não escala.",
+  "seedVotes": 11,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.pipefy.com/pt-br/precos/"]
+}

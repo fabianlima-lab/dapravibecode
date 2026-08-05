@@ -1,0 +1,15 @@
+{
+  "name": "Typeform",
+  "slug": "typeform",
+  "category": "Formulários",
+  "priceBRL": 120,
+  "priceModel": "monthly",
+  "verdict": "sim",
+  "moats": [],
+  "note": "Formulário bonito com lógica condicional. SIM tranquilo.",
+  "longTake": "Um formulário de uma pergunta por tela, com lógica condicional e uma animação suave, é exatamente o tipo de coisa que a IA gera bem na primeira tentativa. As respostas caem numa planilha ou num webhook. Não há rede, não há licença, não há desculpa — só o hábito de pagar em dólar por um form.",
+  "seedVotes": 14,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.typeform.com/pricing/"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kiwify",
+  "slug": "kiwify",
+  "category": "Infoprodutos",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "nao",
+  "moats": ["pix"],
+  "note": "Mesma história da Hotmart: o moat é ser quem segura o dinheiro.",
+  "longTake": "Área de membros, checkout bonito, upsell — tudo isso é software replicável. O que não é replicável é a posição de quem processa o pagamento: receber, reter, repassar e responder por fraude exige autorização do Banco Central. A Kiwify compete com a Hotmart em taxa e UX, mas o moat das duas é o mesmo: elas seguram o dinheiro, você não pode.",
+  "seedVotes": 15,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://kiwify.com.br/taxas"]
+}

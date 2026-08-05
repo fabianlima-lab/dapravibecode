@@ -1,0 +1,15 @@
+{
+  "name": "Bling",
+  "slug": "bling",
+  "category": "ERP",
+  "priceBRL": 75,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe", "rede"],
+  "note": "Emissão fiscal homologada na SEFAZ. Não é código, é compliance.",
+  "longTake": "O painel de pedidos, estoque e cadastro de produtos um vibecoder clona sem suar. O problema é o resto: emissão de NF-e homologada na SEFAZ, certificado digital, contingência e as centenas de integrações com marketplaces que o Bling mantém. O moat tem CNPJ e certificado A1 — e não cabe num prompt.",
+  "seedVotes": 37,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.bling.com.br/planos"]
+}

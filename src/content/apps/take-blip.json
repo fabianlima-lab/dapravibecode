@@ -1,0 +1,15 @@
+{
+  "name": "Take Blip",
+  "slug": "take-blip",
+  "category": "Atendimento",
+  "priceBRL": 1200,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["whatsapp"],
+  "note": "BSP oficial da Meta. Você não vibecoda um contrato com a Meta.",
+  "longTake": "O construtor de chatbot em si é software que qualquer vibecoder replica — fluxos, intenções, respostas. Só que o valor do Take Blip é ser BSP oficial da Meta: acesso contratual à API do WhatsApp Business, com SLA, verificação e volume. Esse contrato não se assina com prompt.",
+  "seedVotes": 29,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.blip.ai/precos/"]
+}

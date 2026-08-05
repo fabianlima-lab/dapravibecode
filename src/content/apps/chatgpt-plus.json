@@ -1,0 +1,15 @@
+{
+  "name": "ChatGPT Plus",
+  "slug": "chatgpt-plus",
+  "category": "IA",
+  "priceBRL": 112,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["rede"],
+  "note": "Ironia: você precisa dele pra vibecodar o resto da lista.",
+  "longTake": "Dá pra montar uma interface de chat sobre uma API de LLM em uma tarde — mas aí você está pagando a API, não substituindo o modelo. Treinar um modelo de fronteira custa bilhões em GPU e dados; esse é o moat de infraestrutura mais literal da lista. E tem a ironia de estimação: é a ferramenta que vibecoda todo o resto do ranking.",
+  "seedVotes": 13,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://openai.com/chatgpt/pricing/"]
+}

@@ -1,0 +1,146 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import AppRow from '../components/AppRow.astro';
+import Icon from '../components/Icon.astro';
+import { USD_BRL } from '../data/fx';
+
+const entries = await getCollection('apps');
+const apps = entries.map((e) => e.data).sort((a, b) => b.seedVotes - a.seedVotes);
+const fmt = (n: number) => n.toLocaleString('pt-BR');
+const total = apps.reduce((s, a) => s + (a.priceModel === 'monthly' ? a.priceBRL : 0), 0);
+const tick = apps
+  .filter((a) => a.priceBRL > 0)
+  .map((a) => `${a.name.toUpperCase()} <b>−R$${fmt(a.priceBRL)}/mês</b>`)
+  .join(' · ');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Dá pra Vibecode? — o ranking',
+  itemListElement: apps.map((a, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: a.name,
+    url: `https://dapravibecode.com.br/app/${a.slug}`
+  }))
+};
+---
+<Base
+  title="Dá pra Vibecode? — Quais assinaturas estão a um prompt de virarem grátis"
+  description="O ranking de SaaS que você pode substituir com um prompt de IA. Vereditos honestos, em português, com os moats que só existem no Brasil: NF-e, Pix, WhatsApp API."
+  jsonLd={jsonLd}
+>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner" set:html={tick + ' · ' + tick} />
+  </div>
+
+  <div class="wrap">
+    <Nav />
+
+    <!-- Entry #000: o próprio site — feature permanente, nunca remover -->
+    <div class="meta">
+      <div class="num">#000</div>
+      <div class="body">
+        <h2>Dá pra Vibecode? — o próprio site</h2>
+        <p>Este site pergunta se dá pra vibecodar apps. Este site foi vibecodado do <a href="https://canivibecodeit.com" target="_blank" rel="noopener">canivibecodeit.com</a> (valeu, e desculpa <Icon name="handshake" />). Um prompt, uma tarde, zero vergonha. Se a tese é verdadeira, ela tem que funcionar em si mesma.</p>
+      </div>
+      <div class="verdict">VEREDITO: DÁ <Icon name="check" /></div>
+    </div>
+
+    <header class="hero">
+      <h1>Dá pra vibecode <span class="blank">____</span>?</h1>
+      <p class="sub">Cada SaaS, uma pergunta: <b>a IA substitui, ou existe um moat de verdade?</b> No Brasil a resposta é diferente — porque aqui o moat raramente é o software. É a <b>NF-e</b>, o <b>Pix</b>, a <b>API oficial do WhatsApp</b>. Vereditos honestos, preços em real, dor em dólar.</p>
+    </header>
+
+    <div class="counter">
+      <div>
+        <div class="label">Assinaturas na mira</div>
+        <div class="amount">R$ <span id="totalBRL" data-total={total}>{fmt(total)}</span><span>/mês</span></div>
+      </div>
+      <div class="note">soma dos apps listados · dólar a R$ {USD_BRL.toFixed(2).replace('.', ',')}<br />seu boleto agradece</div>
+    </div>
+
+    <div class="controls" id="lista">
+      <input type="search" id="search" placeholder="buscar app… (ex: RD Station, Notion, Bling)" aria-label="Buscar app" />
+      <button class="fbtn active" data-f="all">todos</button>
+      <button class="fbtn v-sim" data-f="sim">DÁ</button>
+      <button class="fbtn" data-f="quase">QUASE</button>
+      <button class="fbtn v-nao" data-f="nao">NÃO DÁ</button>
+    </div>
+
+    <p class="legend"><b>Moats brasileiros:</b> <Icon name="stamp" /> NF-e/NFS-e · <Icon name="qr-code" /> Pix/pagamentos · <Icon name="message-circle" /> WhatsApp API · <Icon name="landmark" /> Open Finance · <Icon name="network" /> rede/integrações — quando você vê um desses, o problema não é código.</p>
+
+    <div class="list" id="appList">
+      {apps.map((app, i) => <AppRow app={app} rank={i + 1} />)}
+    </div>
+    <div class="empty" id="empty">Nada encontrado. Submete um PR — vereditos novos toda semana.</div>
+
+    <section class="why" id="porque">
+      <h3>Por que uma versão brasileira?</h3>
+      <div class="grid">
+        <div class="card">
+          <h4><Icon name="banknote" />A dor é 5x maior</h4>
+          <p>US$ 29/mês parece pouco em São Francisco. Aqui é R$ 160+ no cartão, com IOF. O incentivo pra substituir SaaS gringo com um prompt nunca foi tão grande.</p>
+        </div>
+        <div class="card">
+          <h4><Icon name="stamp" />O moat daqui é outro</h4>
+          <p>Nos EUA, o veredito depende do software. No Brasil, depende da SEFAZ. Emitir NF-e, integrar Pix, usar a API oficial do WhatsApp — isso não se vibecoda numa tarde. Saber onde essa linha passa é o valor desta lista.</p>
+        </div>
+        <div class="card">
+          <h4><Icon name="git-fork" />Auto-demonstração</h4>
+          <p>Este site é a prova do próprio conceito: foi vibecodado de outro site. Se deu pra fazer isso, o que mais dá?</p>
+        </div>
+      </div>
+    </section>
+
+    <Footer />
+  </div>
+
+  <script>
+    // contador animado
+    const el = document.getElementById('totalBRL')!;
+    const total = Number(el.dataset.total);
+    const fmt = (n: number) => n.toLocaleString('pt-BR');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let cur = 0;
+      const step = () => {
+        cur += Math.ceil((total - cur) / 12);
+        el.textContent = fmt(cur);
+        if (cur < total) requestAnimationFrame(step);
+      };
+      el.textContent = '0';
+      requestAnimationFrame(step);
+    }
+
+    // busca + filtros (linhas são renderizadas no servidor; aqui só mostra/esconde)
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('.row'));
+    const empty = document.getElementById('empty')!;
+    const search = document.getElementById('search') as HTMLInputElement;
+    let filter = 'all';
+    function apply() {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      rows.forEach((r) => {
+        const ok = (filter === 'all' || r.dataset.verdict === filter) && (!q || r.dataset.search!.includes(q));
+        r.style.display = ok ? '' : 'none';
+        if (ok) {
+          shown++;
+          r.querySelector('.rank')!.textContent = String(shown).padStart(2, '0');
+        }
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    }
+    document.querySelectorAll<HTMLElement>('.fbtn').forEach((b) =>
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.fbtn').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        filter = b.dataset.f!;
+        apply();
+      })
+    );
+    search.addEventListener('input', apply);
+  </script>
+</Base>

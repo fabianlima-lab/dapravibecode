@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+<Base
+  title="Sobre — Dá pra Vibecode?"
+  description="A história do fork, a meta-piada do veredito #000 e a tese: no Brasil o moat não é o software."
+>
+  <div class="wrap">
+    <Nav />
+    <div class="prose">
+      <h1>Sobre</h1>
+      <p><b>Dá pra Vibecode?</b> é um fork assumido e carinhoso do <a href="https://canivibecodeit.com" target="_blank" rel="noopener">canivibecodeit.com</a>. A ideia original é deles; a entrada #000 do ranking — este próprio site, vibecodado de lá numa tarde — é nossa. Se a tese é verdadeira, ela tem que funcionar em si mesma.</p>
+      <h2>A tese</h2>
+      <p>Nos EUA, o veredito depende da dificuldade do software. No Brasil, depende de moats que <b>não se promptam</b>: emissão de NF-e/NFS-e homologada na SEFAZ, processamento de Pix com licença do Banco Central, API oficial do WhatsApp via contrato de BSP com a Meta, conexões de Open Finance e redes físicas ou comerciais acumuladas. Saber onde essa linha passa é o produto.</p>
+      <h2>Regras da casa</h2>
+      <p>Vereditos são opinião editorial, não consultoria. Respeitamos o moat — o tom nunca é "esse app é ruim", é "esse moat é real". Preços são de tabela, verificados na fonte e datados. Quer discordar de um veredito? Ótimo: <a href="/submeter">manda um PR</a>.</p>
+    </div>
+    <Footer />
+  </div>
+</Base>

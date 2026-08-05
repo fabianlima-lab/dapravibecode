@@ -1,0 +1,15 @@
+{
+  "name": "Hotmart",
+  "slug": "hotmart",
+  "category": "Infoprodutos",
+  "priceBRL": 0,
+  "priceModel": "fee",
+  "verdict": "nao",
+  "moats": ["pix", "rede"],
+  "note": "Taxa por venda. Processar pagamento + afiliados = instituição de pagamento.",
+  "longTake": "A área de membros e a página de vendas um vibecoder entrega em um fim de semana. A Hotmart cobra taxa porque faz o que você não pode fazer sem licença: processar pagamento, reter e repassar dinheiro de afiliados, lidar com chargeback e antifraude. Somado à rede de afiliados já existente, o moat é uma fintech inteira, não um site.",
+  "seedVotes": 21,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.hotmart.com/pt-br/pricing"]
+}

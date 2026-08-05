@@ -1,0 +1,15 @@
+{
+  "name": "Nuvemshop",
+  "slug": "nuvemshop",
+  "category": "E-commerce",
+  "priceBRL": 139,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["pix", "rede"],
+  "note": "Checkout, antifraude e split de pagamento. A loja dá; o dinheiro não.",
+  "longTake": "A vitrine, o carrinho e o catálogo você vibecoda num fim de semana — tem template pra tudo. O que segura a Nuvemshop é o dinheiro: checkout com Pix e cartão, antifraude, split e repasse, tudo debaixo de regulação do Banco Central, mais o ecossistema de apps e integrações de frete. A loja é código; o resto é licença.",
+  "seedVotes": 27,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.nuvemshop.com.br/planos-e-precos"]
+}

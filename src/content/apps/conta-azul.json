@@ -1,0 +1,15 @@
+{
+  "name": "Conta Azul",
+  "slug": "conta-azul",
+  "category": "Financeiro",
+  "priceBRL": 189,
+  "priceModel": "monthly",
+  "verdict": "nao",
+  "moats": ["nfe", "openfinance"],
+  "note": "Conciliação bancária + contador integrado. Moat regulatório.",
+  "longTake": "Um dashboard financeiro com lançamentos manuais? Tarde de sábado. Mas o Conta Azul vive de conciliação bancária automática via Open Finance e da ponte com o contador — emissão de nota, obrigações fiscais, tudo integrado. As duas pontas exigem licença e homologação, não código.",
+  "seedVotes": 33,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://contaazul.com/planos-e-precos/"]
+}

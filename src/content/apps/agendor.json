@@ -1,0 +1,15 @@
+{
+  "name": "Agendor",
+  "slug": "agendor",
+  "category": "CRM",
+  "priceBRL": 66,
+  "priceModel": "monthly",
+  "verdict": "quase",
+  "moats": [],
+  "note": "CRM simples pra time pequeno? Uma planilha turbinada resolve.",
+  "longTake": "Funil de vendas, contatos e follow-up pra um time pequeno é CRUD clássico — um app custom cobre o essencial e ainda fica do seu jeito. O que fica de fora é o polimento acumulado: app mobile maduro, relatórios prontos, integrações nativas. Pra uso pessoal ou time de três, dá; pra operação de vendas grande, o custo de manter o seu vira o moat deles.",
+  "seedVotes": 22,
+  "addedAt": "2026-08-05",
+  "priceCheckedAt": "2026-08-05",
+  "sources": ["https://www.agendor.com.br/planos/"]
+}
