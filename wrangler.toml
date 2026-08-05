@@ -1,0 +1,7 @@
+name = "dapravibecode"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-08-01"
+
+[[kv_namespaces]]
+binding = "VOTES"
+id = "899fc64056d544dbbf6897c45132c1c7"
